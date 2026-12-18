@@ -1,7 +1,7 @@
 {
   "name": "homebridge-hatch-white-noise",
   "displayName": "Hatch White Noise",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
   "description": "Hatch Rest Mini in Apple Home as one control: on = White Noise, slider = volume. Based on homebridge-hatch-baby-rest 6.3.0.",
   "main": "lib/plugin/index.js",
