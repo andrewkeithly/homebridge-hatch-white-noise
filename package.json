@@ -1,0 +1,21 @@
+{
+  "name": "homebridge-hatch-white-noise",
+  "displayName": "Hatch White Noise",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Hatch Rest Mini in Apple Home as one control: on = White Noise, slider = volume. Based on homebridge-hatch-baby-rest 6.3.0.",
+  "main": "lib/plugin/index.js",
+  "keywords": ["homebridge-plugin", "hatch", "rest mini", "white noise", "sound machine"],
+  "author": "andrewkeithly (fork of dgreif/homebridge-hatch-baby-rest)",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/andrewkeithly/homebridge-hatch-white-noise.git" },
+  "dependencies": {
+    "aws-iot-device-sdk": "2.2.16",
+    "pure-color": "1.3.0",
+    "rxjs": "7.8.2"
+  },
+  "engines": {
+    "node": "^20 || ^22 || ^24 || ^26",
+    "homebridge": "^1.5.1 || ^2.0.0-beta.0"
+  }
+}

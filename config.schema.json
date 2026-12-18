@@ -1,0 +1,28 @@
+{
+  "pluginAlias": "HatchWhiteNoise",
+  "pluginType": "platform",
+  "singular": true,
+  "headerDisplay": "Hatch Rest Mini as one White Noise control: on/off plays White Noise, the slider sets volume. Other Hatch models behave as in homebridge-hatch-baby-rest.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "email": { "title": "Hatch account email", "type": "string", "required": true },
+      "password": { "title": "Hatch account password", "type": "string", "required": true, "x-schema-form": { "type": "password" } },
+      "accessoryType": {
+        "title": "Show the Rest Mini in Apple Home as",
+        "type": "string",
+        "default": "fan",
+        "oneOf": [
+          { "title": "Fan (slider = volume)", "enum": ["fan"] },
+          { "title": "Dimmable light (brightness = volume)", "enum": ["light"] }
+        ],
+        "description": "Fan is recommended: a light gets switched off by 'turn off all the lights'."
+      },
+      "defaultVolume": {
+        "title": "Volume when turned on from 0%",
+        "type": "integer", "minimum": 1, "maximum": 100, "default": 30
+      },
+      "debug": { "title": "Debug logging", "type": "boolean", "default": false }
+    }
+  }
+}
